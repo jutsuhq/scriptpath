@@ -1,0 +1,844 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "shouldTranslate": false
+    },
+    "CFBundleName": {
+      "shouldTranslate": false
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath records you with the front camera while the script scrolls under the lens."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يسجّلك Scriptpath بالكاميرا الأمامية بينما يتحرك النص أسفل العدسة."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath et grava amb la càmera frontal mentre el guió es desplaça sota l’objectiu."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath vás nahrává předním fotoaparátem, zatímco se pod objektivem posouvá scénář."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath optager dig med frontkameraet, mens scriptet ruller under linsen."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath nimmt dich mit der Frontkamera auf, während das Skript unter dem Objektiv scrollt."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Scriptpath σάς εγγράφει με την μπροστινή κάμερα ενώ το σενάριο κυλά κάτω από τον φακό."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath te graba con la cámara frontal mientras el guion se desplaza bajo el objetivo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath nauhoittaa sinut etukameralla, kun skripti vierii linssin alla."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath vous filme avec la caméra frontale pendant que le script défile sous l’objectif."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath מקליט אותך במצלמה הקדמית בזמן שהתסריט גולל מתחת לעדשה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath स्क्रिप्ट के लेंस के नीचे स्क्रॉल होने के दौरान फ़्रंट कैमरा से आपको रिकॉर्ड करता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath vas snima prednjom kamerom dok se scenarij pomiče ispod objektiva."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Scriptpath az előlapi kamerával rögzít, miközben a szöveg a lencse alatt görget."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath merekam Anda dengan kamera depan saat skrip bergulir di bawah lensa."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath ti registra con la fotocamera frontale mentre il copione scorre sotto l’obiettivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpathは、原稿がレンズの下でスクロールする間、前面カメラであなたを録画します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath는 대본이 렌즈 아래에서 스크롤되는 동안 전면 카메라로 사용자를 녹화합니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath merakam anda dengan kamera hadapan semasa skrip bergerak di bawah lensa."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath tar deg opp med frontkameraet mens manuset ruller under linsen."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath neemt je op met de voorste camera terwijl het script onder de lens scrolt."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath nagrywa Cię przednim aparatem, gdy skrypt przewija się pod obiektywem."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Scriptpath grava você com a câmera frontal enquanto o roteiro rola sob a lente."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Scriptpath grava-o com a câmara frontal enquanto o guião se desloca sob a lente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath te înregistrează cu camera frontală în timp ce scriptul derulează sub obiectiv."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath записывает вас на фронтальную камеру, пока сценарий прокручивается под объективом."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath vás nahráva predným fotoaparátom, kým sa pod objektívom posúva scenár."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath spelar in dig med framkameran medan manuset rullar under linsen."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath บันทึกคุณด้วยกล้องหน้าขณะที่สคริปต์เลื่อนอยู่ใต้เลนส์"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath, senaryo objektifin altında kayarken sizi ön kamerayla kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath записує вас на фронтальну камеру, поки сценарій прокручується під об'єктивом."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath quay bạn bằng camera trước trong khi kịch bản cuộn bên dưới ống kính."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath 会在脚本于镜头下方滚动时，用前置相机录制你。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath 會在腳本於鏡頭下方捲動時，用前置相機錄下你。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath listens to your voice on this iPhone to scroll the script as you read and to record the take's sound."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستمع Scriptpath إلى صوتك على هذا الـ iPhone ليحرّك النص أثناء قراءتك ويسجّل صوت اللقطة."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath escolta la teva veu en aquest iPhone per desplaçar el guió mentre llegeixes i per gravar el so de la presa."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath poslouchá váš hlas v tomto iPhonu, aby posouval scénář podle vašeho čtení a nahrál zvuk záběru."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath lytter til din stemme på denne iPhone for at rulle scriptet, mens du læser, og for at optage lyden til din take."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath hört auf diesem iPhone auf deine Stimme, um das Skript beim Lesen scrollen zu lassen und den Ton des Takes aufzunehmen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Scriptpath ακούει τη φωνή σας σε αυτό το iPhone για να κυλά το σενάριο καθώς διαβάζετε και για να εγγράφει τον ήχο του τέικ."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath escucha tu voz en este iPhone para desplazar el guion mientras lees y para grabar el sonido de la toma."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath kuuntelee ääntäsi tällä iPhonella vierittääkseen skriptiä lukiessasi ja nauhoittaakseen oton äänen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath écoute votre voix sur cet iPhone pour faire défiler le script pendant que vous lisez et pour enregistrer le son de la prise."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath מקשיב לקול שלך ב‑iPhone הזה כדי לגלול את התסריט בזמן שאתה קורא ולהקליט את הקול של הטייק."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath इस iPhone पर आपकी आवाज़ सुनता है ताकि आपके पढ़ने के साथ स्क्रिप्ट स्क्रॉल हो और टेक की आवाज़ रिकॉर्ड हो सके।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath sluša vaš glas na ovom iPhoneu kako bi pomicao scenarij dok čitate i snimio zvuk snimke."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Scriptpath ezen az iPhone-on hallgatja a hangodat, hogy olvasás közben görgesse a szöveget, és rögzítse a take hangját."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath mendengarkan suara Anda di iPhone ini untuk menggulirkan skrip saat Anda membaca dan merekam suara take."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath ascolta la tua voce su questo iPhone per far scorrere il copione mentre leggi e per registrare l’audio della ripresa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpathは、読み上げに合わせて原稿をスクロールし、テイクの音声を録音するために、このiPhoneであなたの声を聞き取ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath는 사용자가 읽는 대로 대본을 스크롤하고 테이크의 소리를 녹음하기 위해 이 iPhone에서 음성을 듣습니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath mendengar suara anda pada iPhone ini untuk menggerakkan skrip semasa anda membaca dan untuk merakam bunyi take."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath lytter til stemmen din på denne iPhonen for å rulle manuset mens du leser, og for å ta opp lyden til taken."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath luistert op deze iPhone naar je stem om het script te laten scrollen terwijl je leest en om het geluid van de take op te nemen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath słucha Twojego głosu na tym iPhonie, aby przewijać skrypt w miarę czytania i nagrywać dźwięk ujęcia."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Scriptpath ouve sua voz neste iPhone para rolar o roteiro enquanto você lê e para gravar o som do take."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Scriptpath ouve a sua voz neste iPhone para deslocar o guião enquanto lê e para gravar o som do take."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath îți ascultă vocea pe acest iPhone pentru a derula scriptul pe măsură ce citești și pentru a înregistra sunetul dublei."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath слушает ваш голос на этом iPhone, чтобы прокручивать сценарий по мере чтения и записывать звук дубля."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath počúva váš hlas v tomto iPhone, aby posúval scenár podľa vášho čítania a nahral zvuk záberu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath lyssnar på din röst på den här iPhone för att rulla manuset medan du läser och för att spela in tagningens ljud."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath ฟังเสียงของคุณบน iPhone เครื่องนี้เพื่อเลื่อนสคริปต์ตามที่คุณอ่าน และบันทึกเสียงของเทค"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath, siz okurken senaryoyu kaydırmak ve çekimin sesini kaydetmek için bu iPhone'da sesinizi dinler."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath слухає ваш голос на цьому iPhone, щоб прокручувати сценарій під час читання та записувати звук дубля."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath lắng nghe giọng bạn trên iPhone này để cuộn kịch bản theo lời bạn đọc và ghi âm thanh của bản quay."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath 会在此 iPhone 上聆听你的声音，以便随你朗读滚动脚本，并录制片段的声音。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath 會在此 iPhone 上聆聽你的聲音，以便隨你朗讀捲動腳本，並錄下片段的聲音。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath saves your finished takes to Photos."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ Scriptpath لقطاتك المكتملة في الصور."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath desa les teves preses acabades a Fotos."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath ukládá hotové záběry do Fotek."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath gemmer dine færdige takes i Fotos."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath sichert deine fertigen Takes in Fotos."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Scriptpath αποθηκεύει τα ολοκληρωμένα τέικ στις Φωτογραφίες."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath guarda tus tomas terminadas en Fotos."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath tallentaa valmiit ottosi Kuviin."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath enregistre vos prises terminées dans Photos."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath שומר את הטייקים המוכנים שלך בתמונות."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath आपके तैयार टेक को फ़ोटो में सेव करता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath sprema gotove snimke u Fotografije."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Scriptpath a kész take-eket a Fotókba menti."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath menyimpan take yang sudah jadi ke Foto."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath salva in Foto le tue riprese finite."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpathは、完成したテイクを写真に保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath는 완성된 테이크를 사진에 저장합니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath menyimpan take siap anda ke Foto."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath lagrer de ferdige takene dine i Bilder."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath bewaart je voltooide takes in Foto's."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath zapisuje gotowe ujęcia w Zdjęciach."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Scriptpath salva seus takes finalizados em Fotos."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Scriptpath guarda os seus takes concluídos em Fotografias."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath salvează dublele terminate în Poze."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath сохраняет готовые дубли в «Фото»."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath ukladá hotové zábery do Fotiek."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath sparar dina färdiga tagningar i Bilder."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath บันทึกเทคที่เสร็จแล้วของคุณลงรูปภาพ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath tamamlanan çekimlerinizi Fotoğraflar'a kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath зберігає готові дублі у «Фото»."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath lưu các bản quay hoàn tất của bạn vào Ảnh."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath 会将你完成的片段存储到照片。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scriptpath 會將你完成的片段儲存到照片。"
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your speech is recognised on this iPhone, never uploaded, so the script can follow your voice."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتم التعرف على كلامك على هذا الـ iPhone ولا يُرفع أبدًا، ليتمكن النص من تتبّع صوتك."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La teva parla es reconeix en aquest iPhone i no es puja mai, perquè el guió pugui seguir la teva veu."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše řeč se rozpoznává v tomto iPhonu a nikdy se neodesílá, aby scénář mohl sledovat váš hlas."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din tale genkendes på denne iPhone og uploades aldrig, så scriptet kan følge din stemme."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Sprache wird auf diesem iPhone erkannt und nie hochgeladen, damit das Skript deiner Stimme folgen kann."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η ομιλία σας αναγνωρίζεται σε αυτό το iPhone και δεν ανεβαίνει ποτέ, ώστε το σενάριο να ακολουθεί τη φωνή σας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu habla se reconoce en este iPhone y nunca se sube, para que el guion pueda seguir tu voz."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puheesi tunnistetaan tällä iPhonella eikä sitä koskaan lähetetä, jotta skripti voi seurata ääntäsi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre voix est reconnue sur cet iPhone et n’est jamais envoyée, afin que le script puisse suivre votre voix."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הדיבור שלך מזוהה ב‑iPhone הזה ואינו מועלה לעולם, כדי שהתסריט יוכל לעקוב אחרי הקול שלך."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपकी स्पीच इसी iPhone पर पहचानी जाती है, कभी अपलोड नहीं होती, ताकि स्क्रिप्ट आपकी आवाज़ को फ़ॉलो कर सके।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaš se govor prepoznaje na ovom iPhoneu i nikad se ne šalje, kako bi scenarij mogao pratiti vaš glas."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A beszéded ezen az iPhone-on kerül felismerésre, soha nem töltődik fel, így a szöveg követni tudja a hangodat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ucapan Anda dikenali di iPhone ini, tidak pernah diunggah, agar skrip bisa mengikuti suara Anda."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo parlato viene riconosciuto su questo iPhone e non viene mai caricato, così il copione può seguire la tua voce."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声はこのiPhone上で認識され、アップロードされることはありません。原稿があなたの声に合わせて動きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "음성은 이 iPhone에서 인식되며 업로드되지 않으므로 대본이 사용자의 목소리를 따라갈 수 있습니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pertuturan anda dikenali pada iPhone ini, tidak pernah dimuat naik, supaya skrip dapat mengikuti suara anda."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talen din gjenkjennes på denne iPhonen og lastes aldri opp, slik at manuset kan følge stemmen din."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je spraak wordt op deze iPhone herkend en nooit geüpload, zodat het script je stem kan volgen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twoja mowa jest rozpoznawana na tym iPhonie i nigdy nie jest wysyłana, aby skrypt mógł podążać za Twoim głosem."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua fala é reconhecida neste iPhone e nunca é enviada, para que o roteiro possa acompanhar sua voz."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A sua voz é reconhecida neste iPhone, nunca é enviada, para que o guião possa acompanhar a sua voz."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorbirea ta este recunoscută pe acest iPhone și nu este încărcată niciodată, astfel încât scriptul să îți poată urmări vocea."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваша речь распознаётся на этом iPhone и никуда не отправляется, чтобы сценарий мог следовать за вашим голосом."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaša reč sa rozpoznáva v tomto iPhone a nikdy sa neodosiela, aby scenár mohol sledovať váš hlas."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditt tal känns igen på den här iPhone och laddas aldrig upp, så att manuset kan följa din röst."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เสียงพูดของคุณถูกรู้จำบน iPhone เครื่องนี้ ไม่อัปโหลดเลย สคริปต์จึงตามเสียงของคุณได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konuşmanız bu iPhone'da tanınır ve asla yüklenmez; böylece senaryo sesinizi takip edebilir."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваше мовлення розпізнається на цьому iPhone і нікуди не надсилається, щоб сценарій міг іти за вашим голосом."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giọng nói của bạn được nhận dạng trên iPhone này, không bao giờ tải lên, để kịch bản có thể theo giọng bạn."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的语音在此 iPhone 上识别，绝不上传，因此脚本能跟随你的声音。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的語音在此 iPhone 上辨識，絕不上傳，因此腳本能跟隨你的聲音。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
