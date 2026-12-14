@@ -53,12 +53,6 @@ Real screens from the app, running on an iPhone simulator.
     <td align="center"><img src="docs/assets/ui-07-take.jpg" alt="Take review with a trim timeline, split, delete clip, star, share and save to Photos" width="200"><br><sub><b>Take.</b> Trim, split, star, save or share.</sub></td>
     <td align="center"><img src="docs/assets/ui-08-scrolling.jpg" alt="Scrolling modes: voice, fixed speed or manual" width="200"><br><sub><b>Scrolling.</b> Voice, Speed or Manual.</sub></td>
   </tr>
-  <tr>
-    <td align="center"><img src="docs/assets/ui-09-settings.jpg" alt="Teleprompter settings: scrolling, reading speed, voice languages, display and recording" width="200"><br><sub><b>Settings.</b> Scrolling, display, recording.</sub></td>
-    <td align="center"><img src="docs/assets/ui-10-text-and-column.jpg" alt="Text size, column width, column height and backdrop for the prompter text" width="200"><br><sub><b>Text and column.</b> Size, width, height, backdrop.</sub></td>
-    <td align="center"><img src="docs/assets/ui-11-voice-language.jpg" alt="Voice language for a script, detected automatically from its text" width="200"><br><sub><b>Voice language.</b> Detected from the script's text.</sub></td>
-    <td align="center"><img src="docs/assets/ui-12-voice-languages.jpg" alt="On-device speech languages available to download on this iPhone" width="200"><br><sub><b>Voice languages.</b> Downloaded once, then offline.</sub></td>
-  </tr>
 </table>
 
 ## Why Scriptpath
